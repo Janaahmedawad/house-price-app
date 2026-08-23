@@ -248,9 +248,9 @@ house-price-project/
 
 ├── screenshots/
 
-│   ├── prediction-form.png.png
+│   ├── prediction-form.png
 
-│   └── prediction-result.png.png
+│   └── prediction-result.png
 
 │
 
