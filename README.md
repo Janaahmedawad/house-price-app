@@ -202,7 +202,7 @@ house-price-project/
 
 │   ├── models/
 
-│   │   └── house\_price.pkl # downloaded separately from Hugging Face
+│   │   └── house\_price.pkl  # downloaded separately from Hugging Face
 
 │   │
 
@@ -246,15 +246,17 @@ house-price-project/
 
 │
 
+├── screenshots/
+
+│   ├── prediction-form.png.png
+
+│   └── prediction-result.png.png
+
+│
+
 ├── .gitignore
 
 └── README.md
-
-├── screenshots/
-
-│   ├── prediction-form.png
-
-│   └── prediction-result.png
 
 ```
 
