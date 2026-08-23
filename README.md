@@ -1,7 +1,3 @@
-
-
-````markdown
-
 \# House Price Prediction App
 
 
@@ -851,6 +847,4 @@ Dataset:
 \[https://www.kaggle.com/datasets/juhibhojani/house-price](https://www.kaggle.com/datasets/juhibhojani/house-price)
 
 
-
-````
 
